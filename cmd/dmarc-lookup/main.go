@@ -4,7 +4,7 @@ import (
 	"flag"
 	"log"
 
-	"github.com/emersion/go-msgauth/dmarc"
+	"github.com/uatuko/go-msgauth/dmarc"
 )
 
 func main() {

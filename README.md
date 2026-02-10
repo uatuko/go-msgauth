@@ -1,6 +1,6 @@
 # go-msgauth
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/emersion/go-msgauth.svg)](https://pkg.go.dev/github.com/emersion/go-msgauth)
+[![Go Reference](https://pkg.go.dev/badge/github.com/uatuko/go-msgauth.svg)](https://pkg.go.dev/github.com/uatuko/go-msgauth)
 
 A Go library and tools to authenticate e-mails.
 
@@ -26,6 +26,6 @@ MIT
 [DKIM]: https://tools.ietf.org/html/rfc6376
 [Authentication-Results]: https://tools.ietf.org/html/rfc7601
 [DMARC]: https://tools.ietf.org/html/rfc7489
-[`dkim`]: https://pkg.go.dev/github.com/emersion/go-msgauth/dkim
-[`authres`]: https://pkg.go.dev/github.com/emersion/go-msgauth/authres
-[`dmarc`]: https://pkg.go.dev/github.com/emersion/go-msgauth/dmarc
+[`dkim`]: https://pkg.go.dev/github.com/uatuko/go-msgauth/dkim
+[`authres`]: https://pkg.go.dev/github.com/uatuko/go-msgauth/authres
+[`dmarc`]: https://pkg.go.dev/github.com/uatuko/go-msgauth/dmarc

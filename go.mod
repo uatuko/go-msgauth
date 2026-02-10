@@ -1,4 +1,4 @@
-module github.com/emersion/go-msgauth
+module github.com/uatuko/go-msgauth
 
 go 1.23.0
 
